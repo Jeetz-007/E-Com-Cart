@@ -87,3 +87,12 @@ b. Run frontend → npm run dev (port 5173)
 c. Visit http://localhost:5173 in your browser
 d. Add products → Manage cart → Checkout → View receipt
 
+## Screenshots
+
+| View | Screenshot |
+|------|-------------|
+| Home (Products Grid and Cart) | ![Home](https://github.com/Jeetz-007/E-Com-Cart/blob/main/screenshots/Cart.png?raw=true)|
+| Checkout | ![Checkout](https://github.com/Jeetz-007/E-Com-Cart/blob/main/screenshots/Checkout%20Popup.png?raw=true) |
+| Receipt | ![Receipt](https://github.com/Jeetz-007/E-Com-Cart/blob/main/screenshots/Recipet%20with%20Time%20Stamp.png?raw=true)  |
+
+
